@@ -63,7 +63,7 @@ def test_ancillary_tables(tmp_path):
     ]:
         filepath = pathlib.Path(__file__).parent.parent / "tests/test_data/2000AA/META/"
         with open(filepath / f"{file}.ctl") as f:
-            datasource, table = builder.parse_ctl_file(f.readlines())
+            _datasource, table = builder.parse_ctl_file(f.readlines())
             rrf_path = filepath / f"{file}.RRF"
             builder.create_parquet(rrf_path, tmp_path, table)
             cursor.execute(
