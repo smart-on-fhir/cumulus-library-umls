@@ -21,6 +21,7 @@ dev = [
     "ruff < 0.18",
     "pre-commit",
     "pytest",
+    "pytest-cov",
     "responses"
 ]
 
